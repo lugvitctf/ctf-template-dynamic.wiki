@@ -12,7 +12,7 @@ Place these files in your Docker image (e.g. in the image build context):
 / (root of image)
 ├─ gen_flag         # executable script (required)
 ├─ challenge.bin    # example binary or compiled challenge (optional)
-└─ assets/          # optional static assets (images, helper files)
+└─ dist/          # optional static assets (images, helper files)
 ```
 
 **`/gen_flag`** must be executable and behave as follows:
