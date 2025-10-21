@@ -1,1 +1,1 @@
-Welcome to the ctf-template-dynamic wiki!
+Go to https://github.com/lugvitctf/ctf-template-dynamic/wiki/Creating-a-CTF
